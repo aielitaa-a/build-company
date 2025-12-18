@@ -1,0 +1,485 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+header {
+    background-image: url(./img/Rectangle.png);
+    height: 70vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.head {
+    width: 100%;
+    max-width: 1600px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    position: relative;
+}
+
+.logo {
+    margin-bottom: 50px;
+}
+
+.logo img {
+    margin-left: 300px;
+    width: 50px;
+    margin-top: -15px;
+    position: fixed;
+}
+
+.logo input {
+    margin-left: 1200px;
+    width: 45px;
+    margin-top: -15px;
+    position: fixed;
+}
+
+.text {
+    color: #FFFFFF;
+    font-size: 25px;
+    margin-left: 440px;
+    text-align: center;
+    margin-top: 70px;
+    line-height: 60px;
+    font-weight: 100;
+}
+
+.text p {
+    font-size: 15px;
+    margin-top: 7px;
+    margin-left: 10px;
+}
+
+.blocktwo {
+    margin: auto;
+    max-width: 1600px;
+    width: 100%;
+    position: relative;
+}
+
+.block2 {
+    position: absolute;
+    top: -370px;
+    width: 850px;
+    height: 260px;
+    background-color: #F7F7F7;
+    margin-left: 300px;
+    margin-top: 2px;
+}
+
+.age {
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 50px;
+}
+
+.age1 h1 {
+    font-size: 70px;
+    color: #F7654A;
+}
+
+.age1 h3 {
+    font-size: 36px;
+    font-weight: 100;
+    margin-left: 14px;
+}
+
+.age1 p {
+    font-size: 15px;
+    color: #999999;
+    margin-left: 10px;
+}
+
+.blockthree {
+    margin: auto;
+    max-width: 1600px;
+    margin-top: 50px;
+}
+
+.blockthree h1 {
+    margin-top: 50px;
+    margin-left: 420px;
+    color: #404149;
+    font-size: 30px;
+}
+
+.text3 {
+    margin-top: 260px;
+    margin-left: 450px;
+    font-style: 35px;
+}
+
+.text3 h1 {
+    margin-left: 66px;
+}
+
+.all {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.three img {
+    width: 250x;
+    height: 310px;
+    margin-top: 60px;
+}
+
+.three h3 {
+    color: #404149;
+    margin-top: 80px;
+}
+
+.three p {
+    color: #999999;
+    margin-top: 20px;
+    font-style: 10px;
+}
+
+.blockfour {
+    margin: auto;
+    max-width: 1600px;
+    width: 100%;
+    height: 160px;
+    background-color: #F7654A;
+    margin-top: 80px;
+    position: relative;
+}
+
+.four {
+    color: #FFFFFF;
+    position: absolute;
+    margin-top: 30px;
+    font-size: 30px;
+    margin-left: 270px;
+}
+
+.four span {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.four img {
+    margin-left: 800px;
+    width: 190px;
+    height: 40px;
+    margin-bottom: 80px;
+    position: absolute;
+    top: 30px;
+}
+
+.blockfive {
+    margin: auto;
+    max-width: 1600px;
+}
+
+.text5 h2 {
+    margin-top: 70px;
+    margin-left: 520px;
+    font-size: 40px;
+}
+
+.img5 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.img5 img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.blocksix {
+    margin-top: 50px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-gap: 0;
+    width: 100%;
+}
+
+.blocksix img {
+    width: 100%;
+    height: auto;
+}
+
+.blockseven {
+    margin: auto;
+    max-width: 1600px;
+    margin-left: 50px;
+}
+
+.text7 h2 {
+    margin-top: 150px;
+    margin-left: 520px;
+    font-size: 40px;
+}
+
+.seven {
+    margin-left: 280px;
+    margin-top: 50px;
+}
+
+.img7 {
+    display: flex;
+}
+
+.img7 h3 {
+    margin-left: 20px;
+    color: #F7654A;
+}
+
+.img72 {
+    display: flex;
+    margin-top: 35px;
+}
+
+.img72 h3 {
+    margin-left: 20px;
+    color: #F7654A;
+}
+
+.ipsum {
+    margin-top: 35px;
+    color: #999999;
+    font-size: 13px;
+}
+
+.img73 {
+    display: flex;
+    margin-top: 35px;
+}
+
+.img73 h3 {
+    margin-left: 20px;
+    color: #F7654A;
+}
+
+.img74 {
+    display: flex;
+    margin-top: 35px;
+}
+
+.img74 h3 {
+    margin-left: 20px;
+    color: #F7654A;
+}
+
+.blockeight {
+    margin: auto;
+    max-width: 1600px;
+    width: 100%;
+    height: 300px;
+    background-color: #404149;
+    margin-top: 80px;
+    position: relative;
+}
+
+.eight h2 {
+    margin-left: 600px;
+    font-size: 36px;
+    color: #FFFFFF;
+    position: absolute;
+    margin-top: 90px;
+}
+
+.img8 {
+    display: flex;
+    gap: 60px;
+    position: absolute;
+    margin-left: 200px;
+    margin-top: 160px;
+}
+
+.blocknine {
+    margin: auto;
+    max-width: 1600px;
+    width: 100%;
+    margin-top: 150px;
+}
+
+.nine h2 {
+    margin-left: 535px;
+    font-size: 35px;
+}
+
+.white {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    position: relative;
+}
+
+.img-nine {
+    margin: 10px;
+}
+
+.img-nine img {
+    max-width: 100%;
+    height: auto;
+    margin-top: 60px;
+
+}
+
+h4 {
+    margin-top: 15px;
+    font-size: 20px;
+}
+
+.orange {
+    color: #F7654A;
+}
+
+.img-nine .kov {
+    position: absolute;
+    top: 50px;
+    left: 95px;
+}
+
+.img-nine .kov1 {
+    position: absolute;
+    top: 50px;
+    left: 1080px;
+}
+
+.img-nine .kov2 {
+    position: absolute;
+    top: 50px;
+    left: 590px;
+}
+
+.img-nine .p1 {
+    position: absolute;
+    top: 170px;
+    left: 95px;
+}
+
+.img-nine .p2 {
+    position: absolute;
+    top: 170px;
+    left: 590px;
+}
+
+.img-nine .p3 {
+    position: absolute;
+    top: 170px;
+    left: 1080px;
+}
+
+.blockten {
+    margin: auto;
+    max-width: 1600px;
+    width: 100%;
+    height: 160px;
+    background-color: #F7654A;
+    margin-top: 150px;
+    position: relative;
+}
+
+.ten {
+    color: #FFFFFF;
+    position: absolute;
+    margin-top: 30px;
+    font-size: 30px;
+    margin-left: 270px;
+}
+
+.ten span {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.ten img {
+    margin-left: 800px;
+    width: 190px;
+    height: 40px;
+    margin-bottom: 80px;
+    position: absolute;
+    top: 30px;
+}
+
+.blockelev {
+    margin: auto;
+    max-width: 1600px;
+    width: 100%;
+}
+
+.elev h2 {
+    margin: auto;
+    font-size: 35px;
+    margin-top: 100px;
+    margin-left: 670px;
+}
+
+.all-inf {
+    margin-top: 90px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    max-width: 70%;
+    margin-left: 200px;
+}
+
+.inf h3 {
+    text-align: center;
+    margin-left: -10px;
+    margin-top: 20px;
+}
+
+.inf .local {
+    margin-left: 80px;
+}
+
+.inf .tel {
+    margin-left: 40px;
+}
+
+.inf .time {
+    margin-left: 34px;
+}
+
+.inf .mess {
+    margin-left: 15px;
+}
+
+.inf .up {
+    color: #999999;
+}
+
+.inf .down4 {
+    color: #F7654A;
+}
+
+.blocktw {
+    margin: auto;
+    max-width: 1600px;
+    width: 100%;
+    height: 50px;
+    background-color: #404149;
+    margin-top: 150px;
+    position: relative;
+}
+
+.tw p {
+    position: absolute;
+    margin-top: 20px;
+    margin-left: 250px;
+    color: #FFFFFF;
+}
+
+.tw span {
+    margin-left: 520px;
+    color: #FFFFFF;
+}
